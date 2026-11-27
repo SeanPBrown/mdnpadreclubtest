@@ -171,7 +171,7 @@ body {
 
 .link-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 20px;
   margin-top: 38px;
 }
@@ -311,6 +311,12 @@ footer {
     flex-direction: column;
     justify-content: center;
     gap: 18px;
+  }
+}
+
+@media (max-width: 900px) {
+  .link-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
