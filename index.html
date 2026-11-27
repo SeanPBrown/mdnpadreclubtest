@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Marcos de Niza Padre Club — supporting students, families, teachers, and staff through service and community partnerships.">
+  <title>Marcos de Niza Padre Club</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Marcos de Niza Padre Club home">
+        <img class="brand-mark" src="assets/padre-logo.png" alt="Marcos de Niza Padre mascot">
+        <span class="brand-name">Marcos de Niza<br><strong>Padre Club</strong></span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">Marcos de Niza High School</p>
+        <h1 id="hero-title">A stronger school community starts with us.</h1>
+        <p class="hero-copy">The Marcos de Niza Padre Club brings families, educators, and supporters together to enrich the school experience and celebrate our Padres.</p>
+      </div>
+    </section>
+
+    <section class="mission section" id="mission" aria-labelledby="mission-title">
+      <div class="section-label">Our Mission</div>
+      <div class="mission-content">
+        <h2 id="mission-title">Supporting every Padre, every day.</h2>
+        <p>The Marcos de Niza Padre Club is a parent and teacher organization dedicated to strengthening the school community through volunteer service, fundraising, family engagement, and meaningful partnerships. We support students, educators, and staff, celebrate Marcos de Niza's traditions, and help create an inclusive environment where every student can learn, grow, and succeed.</p>
+      </div>
+    </section>
+
+    <section class="connect section" id="stay-connected" aria-labelledby="connect-title">
+      <div class="section-heading">
+        <p class="eyebrow">Stay informed</p>
+        <h2 id="connect-title">Keep up with Padre Club events</h2>
+      </div>
+
+      <div class="link-grid">
+        <a class="community-card" href="https://marcosdeniza.tempeunion.org/" target="_blank" rel="noopener noreferrer">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3 2 8l10 5 10-5-10-5Zm-7 7v5c0 2.2 3.1 4 7 4s7-1.8 7-4v-5l-7 3.5L5 10Z"/></svg>
+          </div>
+          <div>
+            <h3>School Website</h3>
+            <p>View school news, calendars, enrollment information, and official announcements.</p>
+            <span class="card-link">Visit Marcos de Niza <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+
+        <a class="community-card" href="https://www.facebook.com/profile.php?id=61592175290198" target="_blank" rel="noopener noreferrer">
+          <div class="card-icon facebook-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-3.3 0-5 2-5 5v2H6v4h3v7h4v-7h3l1-4h-4V9c0-.6.4-1 1-1Z"/></svg>
+          </div>
+          <div>
+            <h3>Facebook</h3>
+            <p>Follow the Padre Club for event updates, volunteer opportunities, and community highlights.</p>
+            <span class="card-link">Follow on Facebook <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>Marcos de Niza Padre Club</strong>
+        <span>Supporting our students and school community.</span>
+      </div>
+      <p>&copy; <span id="year"></span> Marcos de Niza Padre Club</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
